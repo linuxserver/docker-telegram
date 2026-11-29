@@ -708,7 +708,7 @@ rtkit                                                                         0.
 rubberband                                                                    4.0.0-2                               alpm                           
 runc                                                                          1.5.3-1                               alpm                           
 sdl2-compat                                                                   2.32.74-1                             alpm                           
-sdl3                                                                          3.4.20-1                              alpm                           
+sdl3                                                                          3.4.20-2                              alpm                           
 seatd                                                                         0.9.3-1                               alpm                           
 sed                                                                           4.10-2                                alpm                           
 selkies                                                                       2.2.1                                 python                         
