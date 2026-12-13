@@ -260,7 +260,7 @@ libpsl                                         0.21.5-2                    alpm
 libpulse                                       17.0+r134+g77d25a1e6-2      alpm                           
 libquadmath                                    16.2.1+r23+gd564253eb6c8-1  alpm                           
 libraw1394                                     2.1.2-4                     alpm                           
-librist                                        0.2.20-1                    alpm                           
+librist                                        0.2.21-1                    alpm                           
 librsvg                                        2:2.63.4-1                  alpm                           
 libsamplerate                                  0.2.2-3                     alpm                           
 libsasl                                        2.1.28-6                    alpm                           
