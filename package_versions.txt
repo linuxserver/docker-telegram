@@ -436,7 +436,7 @@ svt-av1                                        4.3.0-1                     alpm
 systemd                                        262.2-1                     alpm                           
 systemd-libs                                   262.2-1                     alpm                           
 tar                                            1.35-5                      alpm                           
-telegram-desktop                               7.5.2-1                     alpm                           
+telegram-desktop                               7.5.2-2                     alpm                           
 tinysparql                                     3.12.0-1                    alpm                           
 tpm2-tss                                       4.2.2s-2                    alpm                           
 tree                                           2.3.2-1                     alpm                           
