@@ -57,7 +57,7 @@ eglexternalplatform                            1.2.1-1                     alpm
 enchant                                        2.8.22-1                    alpm                           
 expat                                          2.11.0-1                    alpm                           
 fcft                                           3.3.3-1                     alpm                           
-ffmpeg                                         2:9.1-3                     alpm                           
+ffmpeg                                         2:9.1-4                     alpm                           
 fftw                                           3.3.11-1                    alpm                           
 file                                           5.48-1                      alpm                           
 filesystem                                     2025.10.12-1                alpm                           
@@ -65,7 +65,6 @@ findutils                                      4.11.0-1                    alpm
 flac                                           1.5.0-1                     alpm                           
 fontconfig                                     2:2.18.4-1                  alpm                           
 foot                                           1.28.0-2                    alpm                           
-freeglut                                       3.8.0-1                     alpm                           
 freetype2                                      2.15.0-1                    alpm                           
 fribidi                                        1.0.18-1                    alpm                           
 fuse-common                                    3.18.3-1                    alpm                           
@@ -82,7 +81,7 @@ git                                            2.56.1-1                    alpm
 glib-networking                                1:2.90.1-1                  alpm                           
 glib2                                          2.90.2-1                    alpm                           
 glibc                                          2.44+r95+ga19add984c22-1    alpm                           
-glslang                                        1:1.4.363.0-1               alpm                           
+glslang                                        1:1.4.370.0-1               alpm                           
 glu                                            9.0.3-3                     alpm                           
 glycin                                         2.2.6-2                     alpm                           
 gmp                                            6.3.0-3                     alpm                           
@@ -131,7 +130,6 @@ iputils                                        20250605-1                  alpm
 iso-codes                                      4.20.1-1                    alpm                           
 jack2                                          1.9.22-2                    alpm                           
 jansson                                        2.15.1-1                    alpm                           
-jasper                                         4.2.9-1                     alpm                           
 jbigkit                                        2.2-1                       alpm                           
 jpegxl                                         UNKNOWN                     java-archive                   
 jq                                             1.8.2-1                     alpm                           
@@ -229,7 +227,6 @@ libmakepkg-dropins                             20-2                        alpm
 libmanette                                     0.2.13-2                    alpm                           
 libmd                                          1.3.0-1                     alpm                           
 libmicrohttpd                                  1.0.11-1                    alpm                           
-libmng                                         2.0.3-4                     alpm                           
 libmnl                                         1.0.5-2                     alpm                           
 libmodplug                                     0.8.9.2-1                   alpm                           
 libnetfilter_conntrack                         1.1.1-1                     alpm                           
@@ -252,7 +249,7 @@ libpcap                                        1.11.1-1                    alpm
 libpciaccess                                   0.19-1                      alpm                           
 libpgm                                         5.3.128-4                   alpm                           
 libpipewire                                    1:1.6.12-1                  alpm                           
-libplacebo                                     7.387.0-1                   alpm                           
+libplacebo                                     7.387.0-2                   alpm                           
 libpng                                         1.6.59-1                    alpm                           
 libppd                                         2.1.1-2                     alpm                           
 libproxy                                       0.5.12-1                    alpm                           
@@ -329,7 +326,7 @@ libxpm                                         3.5.20-1                    alpm
 libxrandr                                      1.5.5-1                     alpm                           
 libxrender                                     0.9.13-1                    alpm                           
 libxshmfence                                   1.3.3-1                     alpm                           
-libxslt                                        1.1.45-3                    alpm                           
+libxslt                                        1.1.45-5                    alpm                           
 libxss                                         1.2.5-1                     alpm                           
 libxt                                          1.3.1-1                     alpm                           
 libxtst                                        1.2.6-1                     alpm                           
@@ -407,7 +404,7 @@ qt5-base                                       5.15.19+kde+r97-1           alpm
 qt5-translations                               5.15.19-1                   alpm                           
 qt6-base                                       6.12.1-1                    alpm                           
 qt6-declarative                                6.12.1-1                    alpm                           
-qt6-imageformats                               6.12.1-1                    alpm                           
+qt6-imageformats                               6.12.1-2                    alpm                           
 qt6-svg                                        6.12.1-1                    alpm                           
 qt6-translations                               6.12.1-1                    alpm                           
 qt6-wayland                                    6.12.1-1                    alpm                           
@@ -419,7 +416,7 @@ rubberband                                     4.0.0-2                     alpm
 sdl2-compat                                    2.32.76-1                   alpm                           
 sdl3                                           3.4.22-1                    alpm                           
 sed                                            4.10-2                      alpm                           
-shaderc                                        2026.4-1                    alpm                           
+shaderc                                        2026.5-1                    alpm                           
 shadow                                         4.20.4.arch1-1              alpm                           
 shared-mime-info                               2.5.1-2                     alpm                           
 simdutf                                        9.3.3-1                     alpm                           
